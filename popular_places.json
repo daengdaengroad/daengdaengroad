@@ -2365,6 +2365,18 @@
       "score": 50
     },
     {
+      "name": "돌돌놀이센터",
+      "address": "경기 광주시 문형산길 246-9",
+      "lat": 37.3746309124208,
+      "lng": 127.177436474929,
+      "phone": "",
+      "url": "http://place.map.kakao.com/641326363",
+      "category": "음식점 > 카페 > 테마카페 > 애견카페",
+      "indoor": true,
+      "source": "kakao",
+      "score": 50
+    },
+    {
       "name": "더독",
       "address": "경기 성남시 분당구 석운로120번길 4",
       "lat": 37.3731919717895,
@@ -2432,18 +2444,6 @@
       "phone": "010-2293-4459",
       "url": "http://place.map.kakao.com/1630152847",
       "category": "음식점 > 카페 > 테마카페 > 애견카페",
-      "indoor": true,
-      "source": "kakao",
-      "score": 50
-    },
-    {
-      "name": "보들몽",
-      "address": "경기 성남시 수정구 위례광장로 70",
-      "lat": 37.4707326447928,
-      "lng": 127.141217549114,
-      "phone": "0503-7154-8847",
-      "url": "http://place.map.kakao.com/1047626965",
-      "category": "가정,생활 > 반려동물",
       "indoor": true,
       "source": "kakao",
       "score": 50
@@ -2641,24 +2641,24 @@
       "score": 60
     },
     {
-      "name": "알루엣베이커리",
-      "address": "경기도 용인시 처인구 모현읍 갈월로 172 , 1층",
-      "lat": 37.3249049,
-      "lng": 127.2622561,
-      "phone": "",
-      "url": "https://blog.naver.com/aluat",
-      "category": "음식점>카페,디저트",
-      "indoor": true,
-      "source": "naver",
-      "score": 60
-    },
-    {
       "name": "남사커피",
       "address": "경기도 용인시 처인구 남사읍 경기동로518번길 58",
       "lat": 37.1405412,
       "lng": 127.1849398,
       "phone": "",
       "url": "https://www.instagram.com/namsa_coffee",
+      "category": "음식점>카페,디저트",
+      "indoor": true,
+      "source": "naver",
+      "score": 60
+    },
+    {
+      "name": "알루엣베이커리",
+      "address": "경기도 용인시 처인구 모현읍 갈월로 172 , 1층",
+      "lat": 37.3249049,
+      "lng": 127.2622561,
+      "phone": "",
+      "url": "https://blog.naver.com/aluat",
       "category": "음식점>카페,디저트",
       "indoor": true,
       "source": "naver",
@@ -3217,24 +3217,24 @@
       "score": 50
     },
     {
-      "name": "로이테",
-      "address": "경기도 남양주시 조안면 북한강로 866 카페로이테",
-      "lat": 37.593261,
-      "lng": 127.3382584,
-      "phone": "",
-      "url": "https://www.facebook.com/profile.php?id=100087844939687",
-      "category": "음식점>카페,디저트",
-      "indoor": true,
-      "source": "naver",
-      "score": 60
-    },
-    {
       "name": "아유 스페이스",
       "address": "경기도 남양주시 화도읍 북한강로1462번길 71 아유스페이스",
       "lat": 37.636031,
       "lng": 127.3580696,
       "phone": "",
       "url": "https://www.instagram.com/ayu.space/",
+      "category": "음식점>카페,디저트",
+      "indoor": true,
+      "source": "naver",
+      "score": 60
+    },
+    {
+      "name": "로이테",
+      "address": "경기도 남양주시 조안면 북한강로 866 카페로이테",
+      "lat": 37.593261,
+      "lng": 127.3382584,
+      "phone": "",
+      "url": "https://www.facebook.com/profile.php?id=100087844939687",
       "category": "음식점>카페,디저트",
       "indoor": true,
       "source": "naver",
@@ -3361,6 +3361,18 @@
       "score": 50
     },
     {
+      "name": "으르렁애견카페",
+      "address": "경기 파주시 청암로17번길 27",
+      "lat": 37.72883450714017,
+      "lng": 126.73556000098478,
+      "phone": "031-947-1981",
+      "url": "http://place.map.kakao.com/27542772",
+      "category": "음식점 > 카페 > 테마카페 > 애견카페",
+      "indoor": true,
+      "source": "kakao",
+      "score": 50
+    },
+    {
       "name": "애견카페하루",
       "address": "경기 파주시 교하로 87",
       "lat": 37.72763615166222,
@@ -3379,18 +3391,6 @@
       "lng": 126.715761258765,
       "phone": "",
       "url": "http://place.map.kakao.com/24244380",
-      "category": "음식점 > 카페 > 테마카페 > 애견카페",
-      "indoor": true,
-      "source": "kakao",
-      "score": 50
-    },
-    {
-      "name": "으르렁애견카페",
-      "address": "경기 파주시 미래로 369-59",
-      "lat": 37.71151421807205,
-      "lng": 126.74494726772123,
-      "phone": "031-947-1981",
-      "url": "http://place.map.kakao.com/27542772",
       "category": "음식점 > 카페 > 테마카페 > 애견카페",
       "indoor": true,
       "source": "kakao",
@@ -4201,6 +4201,18 @@
       "score": 50
     },
     {
+      "name": "뛰몽뛰몽",
+      "address": "경기 평택시 장안길 90",
+      "lat": 37.0598112153945,
+      "lng": 127.081449790125,
+      "phone": "",
+      "url": "http://place.map.kakao.com/1979751633",
+      "category": "음식점 > 카페 > 테마카페 > 애견카페",
+      "indoor": true,
+      "source": "kakao",
+      "score": 50
+    },
+    {
       "name": "산멍때려",
       "address": "경기 안성시 원곡면 지문북길 91-23",
       "lat": 37.0687928451644,
@@ -4261,18 +4273,6 @@
       "score": 50
     },
     {
-      "name": "뛰뛰댕댕",
-      "address": "경기 용인시 처인구 남사읍 처인성로25번길 8",
-      "lat": 37.10958718622864,
-      "lng": 127.13480298497844,
-      "phone": "",
-      "url": "http://place.map.kakao.com/2028237532",
-      "category": "음식점 > 카페 > 테마카페 > 애견카페",
-      "indoor": true,
-      "source": "kakao",
-      "score": 50
-    },
-    {
       "name": "투웰브",
       "address": "충남 천안시 서북구 성거읍 석문길 146",
       "lat": 36.85792085476122,
@@ -4285,24 +4285,24 @@
       "score": 50
     },
     {
-      "name": "리버런 (휴업중)",
-      "address": "경기 평택시 현덕면 덕목5길 106-33",
-      "lat": 36.9560084394378,
-      "lng": 126.970528702429,
-      "phone": "031-683-1096",
-      "url": "http://place.map.kakao.com/73684883",
+      "name": "뛰뛰댕댕",
+      "address": "경기 용인시 처인구 남사읍 처인성로25번길 8",
+      "lat": 37.10958718622864,
+      "lng": 127.13480298497844,
+      "phone": "",
+      "url": "http://place.map.kakao.com/2028237532",
       "category": "음식점 > 카페 > 테마카페 > 애견카페",
       "indoor": true,
       "source": "kakao",
       "score": 50
     },
     {
-      "name": "멍필드",
-      "address": "경기 안성시 실왕길 39",
-      "lat": 37.0258419832734,
-      "lng": 127.265880727563,
-      "phone": "0507-1382-1262",
-      "url": "http://place.map.kakao.com/676694392",
+      "name": "리버런 (휴업중)",
+      "address": "경기 평택시 현덕면 덕목5길 106-33",
+      "lat": 36.9560084394378,
+      "lng": 126.970528702429,
+      "phone": "031-683-1096",
+      "url": "http://place.map.kakao.com/73684883",
       "category": "음식점 > 카페 > 테마카페 > 애견카페",
       "indoor": true,
       "source": "kakao",
@@ -4375,6 +4375,18 @@
       "lng": 127.27758829343139,
       "phone": "010-9260-1239",
       "url": "http://place.map.kakao.com/49855107",
+      "category": "음식점 > 카페 > 테마카페 > 애견카페",
+      "indoor": true,
+      "source": "kakao",
+      "score": 50
+    },
+    {
+      "name": "멍필드",
+      "address": "경기 안성시 실왕길 39",
+      "lat": 37.0258419832734,
+      "lng": 127.265880727563,
+      "phone": "0507-1382-1262",
+      "url": "http://place.map.kakao.com/676694392",
       "category": "음식점 > 카페 > 테마카페 > 애견카페",
       "indoor": true,
       "source": "kakao",
@@ -4681,18 +4693,6 @@
       "score": 50
     },
     {
-      "name": "카페 이진리",
-      "address": "강원특별자치도 강릉시 임영로 234 이진리",
-      "lat": 37.7620503,
-      "lng": 128.8925458,
-      "phone": "",
-      "url": "https://bio.site/easily",
-      "category": "음식점>카페,디저트",
-      "indoor": true,
-      "source": "naver",
-      "score": 60
-    },
-    {
       "name": "강릉카페 체크이스트",
       "address": "강원특별자치도 강릉시 강변북길 153 체크이스트",
       "lat": 37.7661694,
@@ -4736,6 +4736,18 @@
       "phone": "",
       "url": "",
       "category": "카페,디저트>카페",
+      "indoor": true,
+      "source": "naver",
+      "score": 60
+    },
+    {
+      "name": "바스투체어",
+      "address": "강원특별자치도 강릉시 경강로2115번길 14 1층",
+      "lat": 37.75688,
+      "lng": 128.8971146,
+      "phone": "",
+      "url": "https://www.instagram.com/bastu.chair/",
+      "category": "음식점>카페,디저트",
       "indoor": true,
       "source": "naver",
       "score": 60
@@ -5154,7 +5166,7 @@
       "lat": 37.6624644,
       "lng": 128.664603,
       "phone": "",
-      "url": "https://www.instagram.com/cafe_easily",
+      "url": "https://bio.site/easily",
       "category": "음식점>카페,디저트",
       "indoor": true,
       "source": "naver",
@@ -5209,6 +5221,18 @@
       "score": 60
     },
     {
+      "name": "멍미카페",
+      "address": "경기 포천시 영북면 산정호수로 118",
+      "lat": 38.073579990962564,
+      "lng": 127.2867579994121,
+      "phone": "",
+      "url": "http://place.map.kakao.com/206213965",
+      "category": "음식점 > 카페 > 테마카페 > 애견카페",
+      "indoor": true,
+      "source": "kakao",
+      "score": 50
+    },
+    {
       "name": "마리앤라온",
       "address": "경기 포천시 일동면 수입로 241-15",
       "lat": 37.98693131529063,
@@ -5233,7 +5257,7 @@
       "score": 50
     },
     {
-      "name": "EDEN 에덴",
+      "name": "EDEN 에덴,이든",
       "address": "강원특별자치도 철원군 갈말읍 순담길 43 카페 에덴",
       "lat": 38.1688839,
       "lng": 127.3019288,
@@ -5917,6 +5941,18 @@
       "score": 60
     },
     {
+      "name": "에피",
+      "address": "충청북도 청주시 청원구 내수읍 도원세교로 350 1층 EPPY",
+      "lat": 36.695409,
+      "lng": 127.5577831,
+      "phone": "",
+      "url": "https://www.instagram.com/eppy_coffee",
+      "category": "음식점>카페,디저트",
+      "indoor": true,
+      "source": "naver",
+      "score": 60
+    },
+    {
       "name": "블란서커피",
       "address": "충청북도 청주시 흥덕구 부모산로 85-5 블란서커피",
       "lat": 36.6363934,
@@ -5924,18 +5960,6 @@
       "phone": "",
       "url": "https://www.instagram.com/blanseu__coffee",
       "category": "음식점>카페,디저트",
-      "indoor": true,
-      "source": "naver",
-      "score": 60
-    },
-    {
-      "name": "어반트리",
-      "address": "충청북도 청주시 상당구 남일면 단재로 858 1층 어반트리",
-      "lat": 36.5644769,
-      "lng": 127.5210693,
-      "phone": "",
-      "url": "https://instagram.com/urban.tree_official",
-      "category": "한식>육류,고기요리",
       "indoor": true,
       "source": "naver",
       "score": 60
@@ -6858,20 +6882,8 @@
       "lat": 35.1609375,
       "lng": 126.8592557,
       "phone": "",
-      "url": "",
-      "category": "동물카페",
-      "indoor": true,
-      "source": "naver",
-      "score": 60
-    },
-    {
-      "name": "카페 해담",
-      "address": "전남광주통합특별시 서구 쌍촌로 34 1층 카페 해담",
-      "lat": 35.1479477,
-      "lng": 126.8650301,
-      "phone": "",
-      "url": "",
-      "category": "음식점>카페,디저트",
+      "url": "https://www.instagram.com/mondemong1?fqnt=aXJ0dTV6NG13ZnFm&utm_source=qr",
+      "category": "애견카페",
       "indoor": true,
       "source": "naver",
       "score": 60
@@ -6991,18 +7003,6 @@
       "lng": 127.089055074722,
       "phone": "1688-5930",
       "url": "http://place.map.kakao.com/2130528205",
-      "category": "음식점 > 카페 > 테마카페 > 애견카페",
-      "indoor": true,
-      "source": "kakao",
-      "score": 50
-    },
-    {
-      "name": "자티",
-      "address": "전북특별자치도 완주군 용진읍 상삼용암2길 62-6",
-      "lat": 35.8699883995889,
-      "lng": 127.183498232401,
-      "phone": "063-245-0011",
-      "url": "http://place.map.kakao.com/156778154",
       "category": "음식점 > 카페 > 테마카페 > 애견카페",
       "indoor": true,
       "source": "kakao",
@@ -8761,18 +8761,6 @@
       "score": 50
     },
     {
-      "name": "웨글웨글",
-      "address": "울산 울주군 범서읍 구영로 190",
-      "lat": 35.5668786039068,
-      "lng": 129.246149178307,
-      "phone": "010-2558-0086",
-      "url": "http://place.map.kakao.com/1325037204",
-      "category": "음식점 > 카페 > 테마카페 > 애견카페",
-      "indoor": true,
-      "source": "kakao",
-      "score": 50
-    },
-    {
       "name": "하이보리",
       "address": "울산 북구 연암15길 10",
       "lat": 35.5864111085084,
@@ -8863,6 +8851,18 @@
       "lng": 129.149956871895,
       "phone": "0507-1382-0625",
       "url": "http://place.map.kakao.com/1112489419",
+      "category": "음식점 > 카페 > 테마카페 > 애견카페",
+      "indoor": true,
+      "source": "kakao",
+      "score": 50
+    },
+    {
+      "name": "하프문",
+      "address": "울산 북구 동해안로 1493",
+      "lat": 35.6192306244546,
+      "lng": 129.447235900953,
+      "phone": "052-998-0808",
+      "url": "http://place.map.kakao.com/1969798554",
       "category": "음식점 > 카페 > 테마카페 > 애견카페",
       "indoor": true,
       "source": "kakao",
@@ -10551,23 +10551,11 @@
     {
       "name": "온그리고 카페",
       "address": "제주특별자치도 서귀포시 성산읍 산성효자로114번길 131-1 1층",
-      "lat": 33.4560365,
-      "lng": 126.9083033,
+      "lat": 33.4562731,
+      "lng": 126.908171,
       "phone": "",
       "url": "",
       "category": "브런치카페",
-      "indoor": true,
-      "source": "naver",
-      "score": 60
-    },
-    {
-      "name": "드르쿰다 카페 제주성산점",
-      "address": "제주특별자치도 서귀포시 성산읍 섭지코지로25번길 64 드르쿰다 카페 제주 성산점",
-      "lat": 33.444476,
-      "lng": 126.9190861,
-      "phone": "",
-      "url": "https://delekoomda.com",
-      "category": "음식점>카페,디저트",
       "indoor": true,
       "source": "naver",
       "score": 60
@@ -10580,6 +10568,18 @@
       "phone": "",
       "url": "https://www.instagram.com/if.today.is_christmas",
       "category": "카페,디저트>테마카페",
+      "indoor": true,
+      "source": "naver",
+      "score": 60
+    },
+    {
+      "name": "드르쿰다 카페 제주성산점",
+      "address": "제주특별자치도 서귀포시 성산읍 섭지코지로25번길 64 드르쿰다 카페 제주 성산점",
+      "lat": 33.444476,
+      "lng": 126.9190861,
+      "phone": "",
+      "url": "https://delekoomda.com",
+      "category": "음식점>카페,디저트",
       "indoor": true,
       "source": "naver",
       "score": 60
@@ -10935,18 +10935,6 @@
       "score": 50
     },
     {
-      "name": "자매의 부엌",
-      "address": "서울특별시 강남구 압구정로10길 40 1, 2층",
-      "lat": 37.5209771,
-      "lng": 127.0220489,
-      "phone": "",
-      "url": "https://app.catchtable.co.kr/ct/shop/sisterskitchenus",
-      "category": "음식점>양식",
-      "indoor": true,
-      "source": "naver",
-      "score": 60
-    },
-    {
       "name": "어스테이블",
       "address": "서울특별시 강남구 압구정로10길 40 1층(신사동)",
       "lat": 37.5209277,
@@ -10954,18 +10942,6 @@
       "phone": "",
       "url": "",
       "category": "음식점>양식",
-      "indoor": true,
-      "source": "naver",
-      "score": 60
-    },
-    {
-      "name": "로마띠 카페",
-      "address": "서울특별시 강남구 강남대로118길 49 1층 103호",
-      "lat": 37.5076083,
-      "lng": 127.0269995,
-      "phone": "",
-      "url": "https://romattie-visit.leehyojoo09220000.chatgpt.site/en/",
-      "category": "음식점>카페,디저트",
       "indoor": true,
       "source": "naver",
       "score": 60
@@ -11650,18 +11626,6 @@
       "phone": "02-794-0526",
       "url": "http://place.map.kakao.com/283930207",
       "category": "음식점 > 아시아음식 > 동남아음식 > 베트남음식",
-      "indoor": true,
-      "source": "kakao",
-      "score": 50
-    },
-    {
-      "name": "리틀갱스터",
-      "address": "서울 용산구 새창로12길 11-3",
-      "lat": 37.5391850180856,
-      "lng": 126.957897341651,
-      "phone": "02-3272-4058",
-      "url": "http://place.map.kakao.com/717790455",
-      "category": "음식점 > 양식",
       "indoor": true,
       "source": "kakao",
       "score": 50
@@ -12927,18 +12891,6 @@
       "score": 50
     },
     {
-      "name": "레드팟타코",
-      "address": "경기 수원시 팔달구 정조로 878",
-      "lat": 37.28640149017976,
-      "lng": 127.01551140122628,
-      "phone": "",
-      "url": "http://place.map.kakao.com/1538520736",
-      "category": "음식점 > 양식 > 멕시칸,브라질",
-      "indoor": true,
-      "source": "kakao",
-      "score": 50
-    },
-    {
       "name": "테디플레이트 수원행궁동점",
       "address": "경기 수원시 팔달구 화서문로45번길 12-12",
       "lat": 37.2862296818051,
@@ -13042,6 +12994,18 @@
       "phone": "070-8856-2973",
       "url": "http://place.map.kakao.com/1396066682",
       "category": "음식점 > 카페 > 테마카페 > 애견카페",
+      "indoor": true,
+      "source": "kakao",
+      "score": 50
+    },
+    {
+      "name": "PPK키친 영통점",
+      "address": "경기 수원시 영통구 반달로 84",
+      "lat": 37.2516678926272,
+      "lng": 127.079217779972,
+      "phone": "0507-1349-2855",
+      "url": "http://place.map.kakao.com/30671785",
+      "category": "음식점 > 양식 > 피자",
       "indoor": true,
       "source": "kakao",
       "score": 50
@@ -13246,6 +13210,18 @@
       "phone": "031-423-4260",
       "url": "http://place.map.kakao.com/9122647",
       "category": "음식점 > 한식 > 육류,고기",
+      "indoor": true,
+      "source": "kakao",
+      "score": 50
+    },
+    {
+      "name": "와우리장작구이 백운호수점",
+      "address": "경기 의왕시 능안길 28",
+      "lat": 37.375475808619974,
+      "lng": 126.99818565843572,
+      "phone": "031-426-5392",
+      "url": "http://place.map.kakao.com/27163761",
+      "category": "음식점 > 한식 > 육류,고기 > 오리",
       "indoor": true,
       "source": "kakao",
       "score": 50
@@ -13695,18 +13671,6 @@
       "score": 50
     },
     {
-      "name": "버거비 동탄점",
-      "address": "경기 화성시 동탄구 동탄대로14길 6-44",
-      "lat": 37.18395819512694,
-      "lng": 127.10517159362908,
-      "phone": "031-8055-0662",
-      "url": "http://place.map.kakao.com/1989996576",
-      "category": "음식점 > 양식 > 햄버거",
-      "indoor": true,
-      "source": "kakao",
-      "score": 50
-    },
-    {
       "name": "어썸 베이커리 카페",
       "address": "경기도 용인시 기흥구 하갈로86번길 3 1,2층",
       "lat": 37.2555348,
@@ -13949,9 +13913,9 @@
     {
       "name": "산골항아리바베큐 원당점",
       "address": "경기 고양시 덕양구 공양왕길 40",
-      "lat": 37.67495259820922,
-      "lng": 126.84490825348918,
-      "phone": "031-968-7292",
+      "lat": 37.67494539784894,
+      "lng": 126.84491393620243,
+      "phone": "",
       "url": "http://place.map.kakao.com/2137874101",
       "category": "음식점 > 한식 > 육류,고기",
       "indoor": true,
@@ -14109,7 +14073,7 @@
       "lng": 126.7759581,
       "phone": "",
       "url": "https://www.instagram.com/kissa_coffee_roastery/",
-      "category": "카페,디저트>카페",
+      "category": "음식점>카페,디저트",
       "indoor": true,
       "source": "naver",
       "score": 60
@@ -14523,18 +14487,6 @@
       "score": 50
     },
     {
-      "name": "바람난장어",
-      "address": "경기 남양주시 천마산로 59",
-      "lat": 37.6670751935523,
-      "lng": 127.247553732792,
-      "phone": "031-559-1092",
-      "url": "http://place.map.kakao.com/613489714",
-      "category": "음식점 > 한식 > 해물,생선 > 장어",
-      "indoor": true,
-      "source": "kakao",
-      "score": 50
-    },
-    {
       "name": "이대감순대국",
       "address": "경기 남양주시 진건읍 진건오남로 229",
       "lat": 37.6681746497591,
@@ -14614,6 +14566,18 @@
       "phone": "031-521-3839",
       "url": "http://place.map.kakao.com/250938054",
       "category": "음식점 > 양식 > 햄버거",
+      "indoor": true,
+      "source": "kakao",
+      "score": 50
+    },
+    {
+      "name": "37.5 다산역점",
+      "address": "경기 남양주시 다산중앙로123번길 21-3",
+      "lat": 37.62340131010183,
+      "lng": 127.15145036603181,
+      "phone": "031-555-3705",
+      "url": "http://place.map.kakao.com/533746486",
+      "category": "음식점 > 양식",
       "indoor": true,
       "source": "kakao",
       "score": 50
@@ -14703,6 +14667,18 @@
       "score": 50
     },
     {
+      "name": "으르렁애견카페",
+      "address": "경기 파주시 청암로17번길 27",
+      "lat": 37.72883450714017,
+      "lng": 126.73556000098478,
+      "phone": "031-947-1981",
+      "url": "http://place.map.kakao.com/27542772",
+      "category": "음식점 > 카페 > 테마카페 > 애견카페",
+      "indoor": true,
+      "source": "kakao",
+      "score": 50
+    },
+    {
       "name": "애견카페하루",
       "address": "경기 파주시 교하로 87",
       "lat": 37.72763615166222,
@@ -14710,18 +14686,6 @@
       "phone": "",
       "url": "http://place.map.kakao.com/1394810022",
       "category": "음식점",
-      "indoor": true,
-      "source": "kakao",
-      "score": 50
-    },
-    {
-      "name": "으르렁애견카페",
-      "address": "경기 파주시 미래로 369-59",
-      "lat": 37.71151421807205,
-      "lng": 126.74494726772123,
-      "phone": "031-947-1981",
-      "url": "http://place.map.kakao.com/27542772",
-      "category": "음식점 > 카페 > 테마카페 > 애견카페",
       "indoor": true,
       "source": "kakao",
       "score": 50
@@ -15015,6 +14979,18 @@
       "score": 50
     },
     {
+      "name": "남이가든닭갈비",
+      "address": "경기 가평군 가평읍 북한강변로 1016",
+      "lat": 37.8032548268181,
+      "lng": 127.525432324986,
+      "phone": "010-9464-4262",
+      "url": "http://place.map.kakao.com/10191760",
+      "category": "음식점 > 한식 > 육류,고기 > 닭요리",
+      "indoor": true,
+      "source": "kakao",
+      "score": 50
+    },
+    {
       "name": "남이섬 섬향기",
       "address": "강원특별자치도 춘천시 남산면 남이섬길 1",
       "lat": 37.79090754001437,
@@ -15099,18 +15075,6 @@
       "score": 50
     },
     {
-      "name": "카페 가을",
-      "address": "강원특별자치도 춘천시 남산면 충효로 437",
-      "lat": 37.7364349284048,
-      "lng": 127.662020404898,
-      "phone": "",
-      "url": "http://place.map.kakao.com/1892098378",
-      "category": "음식점 > 카페",
-      "indoor": true,
-      "source": "kakao",
-      "score": 50
-    },
-    {
       "name": "마당육전막국수",
       "address": "강원특별자치도 춘천시 남산면 햇골길 1-22",
       "lat": 37.8371244071393,
@@ -15189,18 +15153,6 @@
       "lng": 127.52571969952176,
       "phone": "031-581-7002",
       "url": "http://place.map.kakao.com/1917844325",
-      "category": "음식점 > 한식 > 육류,고기 > 닭요리",
-      "indoor": true,
-      "source": "kakao",
-      "score": 50
-    },
-    {
-      "name": "양지촌",
-      "address": "강원특별자치도 춘천시 남산면 서천길 145",
-      "lat": 37.8442798056033,
-      "lng": 127.545369065298,
-      "phone": "033-263-1201",
-      "url": "http://place.map.kakao.com/27270356",
       "category": "음식점 > 한식 > 육류,고기 > 닭요리",
       "indoor": true,
       "source": "kakao",
@@ -15351,18 +15303,6 @@
       "score": 50
     },
     {
-      "name": "오늘",
-      "address": "경기 양평군 양평읍 대흥로 243",
-      "lat": 37.4766135595712,
-      "lng": 127.55460742953,
-      "phone": "031-775-7787",
-      "url": "http://place.map.kakao.com/2049466272",
-      "category": "음식점 > 일식 > 돈까스,우동",
-      "indoor": true,
-      "source": "kakao",
-      "score": 50
-    },
-    {
       "name": "바베큐팩토리 양평점",
       "address": "경기 양평군 옥천면 용천로 366",
       "lat": 37.55139965300756,
@@ -15453,6 +15393,18 @@
       "lng": 127.583302682019,
       "phone": "031-773-3422",
       "url": "http://place.map.kakao.com/8462845",
+      "category": "음식점 > 한식",
+      "indoor": true,
+      "source": "kakao",
+      "score": 50
+    },
+    {
+      "name": "용문산황해식당",
+      "address": "경기 양평군 용문면 용문산로 640",
+      "lat": 37.545498761285025,
+      "lng": 127.58363403038915,
+      "phone": "031-773-3775",
+      "url": "http://place.map.kakao.com/8014600",
       "category": "음식점 > 한식",
       "indoor": true,
       "source": "kakao",
@@ -16318,6 +16270,18 @@
       "phone": "033-242-0388",
       "url": "http://place.map.kakao.com/10765210",
       "category": "음식점 > 한식 > 육류,고기 > 닭요리",
+      "indoor": true,
+      "source": "kakao",
+      "score": 50
+    },
+    {
+      "name": "카페 가을",
+      "address": "강원특별자치도 춘천시 남산면 충효로 437",
+      "lat": 37.7364349284048,
+      "lng": 127.662020404898,
+      "phone": "",
+      "url": "http://place.map.kakao.com/1892098378",
+      "category": "음식점 > 카페",
       "indoor": true,
       "source": "kakao",
       "score": 50
@@ -17456,7 +17420,7 @@
       "lat": 37.6624644,
       "lng": 128.664603,
       "phone": "",
-      "url": "https://www.instagram.com/cafe_easily",
+      "url": "https://bio.site/easily",
       "category": "음식점>카페,디저트",
       "indoor": true,
       "source": "naver",
@@ -17506,6 +17470,18 @@
       "phone": "031-531-1500",
       "url": "http://place.map.kakao.com/8669230",
       "category": "음식점 > 한식 > 육류,고기",
+      "indoor": true,
+      "source": "kakao",
+      "score": 50
+    },
+    {
+      "name": "원조이동산장갈비",
+      "address": "경기 포천시 이동면 성장로1289번길 3",
+      "lat": 38.0330058373786,
+      "lng": 127.36491654087,
+      "phone": "031-532-8953",
+      "url": "http://place.map.kakao.com/8046852",
+      "category": "음식점 > 한식 > 육류,고기 > 갈비",
       "indoor": true,
       "source": "kakao",
       "score": 50
@@ -17655,7 +17631,7 @@
       "score": 60
     },
     {
-      "name": "EDEN 에덴",
+      "name": "EDEN 에덴,이든",
       "address": "강원특별자치도 철원군 갈말읍 순담길 43 카페 에덴",
       "lat": 38.1688839,
       "lng": 127.3019288,
@@ -17955,6 +17931,18 @@
       "score": 50
     },
     {
+      "name": "유성 솥뚜껑 본가 수피아",
+      "address": "대전광역시 유성구 갑동로15번길 53 1층 2층",
+      "lat": 36.3621827,
+      "lng": 127.2865852,
+      "phone": "",
+      "url": "https://www.instagram.com/han_supia",
+      "category": "한식>육류,고기요리",
+      "indoor": true,
+      "source": "naver",
+      "score": 60
+    },
+    {
       "name": "가배로스터스",
       "address": "대전광역시 유성구 어은로42번길 21-10 1층 가배로스터스",
       "lat": 36.3635168,
@@ -18123,18 +18111,6 @@
       "score": 50
     },
     {
-      "name": "라븐",
-      "address": "대전 유성구 관들1길 54-2",
-      "lat": 36.4256970615077,
-      "lng": 127.389081552608,
-      "phone": "042-936-4000",
-      "url": "http://place.map.kakao.com/27232197",
-      "category": "음식점 > 양식",
-      "indoor": true,
-      "source": "kakao",
-      "score": 50
-    },
-    {
       "name": "바베큐팩토리 유성점",
       "address": "대전 유성구 대덕대로 895-25",
       "lat": 36.409973253551,
@@ -18166,6 +18142,18 @@
       "phone": "042-825-2000",
       "url": "http://place.map.kakao.com/10313330",
       "category": "음식점 > 한식 > 해물,생선 > 장어",
+      "indoor": true,
+      "source": "kakao",
+      "score": 50
+    },
+    {
+      "name": "한마음정육식당 대전탑립점",
+      "address": "대전 유성구 엑스포로539번길 202-21",
+      "lat": 36.4094549804393,
+      "lng": 127.396597321368,
+      "phone": "042-933-1555",
+      "url": "http://place.map.kakao.com/1184518763",
+      "category": "음식점 > 한식 > 육류,고기",
       "indoor": true,
       "source": "kakao",
       "score": 50
@@ -18987,13 +18975,13 @@
       "score": 60
     },
     {
-      "name": "해물창고 대천본점",
-      "address": "충청남도 보령시 해수욕장8길 71",
-      "lat": 36.3123221,
-      "lng": 126.513577,
+      "name": "한끼밥상 대천 해물뚝배기",
+      "address": "충청남도 보령시 해수욕장6길 9",
+      "lat": 36.3060093,
+      "lng": 126.5172011,
       "phone": "",
-      "url": "https://blog.naver.com/suna02122",
-      "category": "한식>조개요리",
+      "url": "",
+      "category": "음식점>한식",
       "indoor": true,
       "source": "naver",
       "score": 60
@@ -19786,6 +19774,18 @@
       "phone": "0507-1349-1370",
       "url": "http://place.map.kakao.com/89916059",
       "category": "음식점 > 카페 > 테마카페 > 디저트카페",
+      "indoor": true,
+      "source": "kakao",
+      "score": 50
+    },
+    {
+      "name": "바다향칼국수",
+      "address": "전남광주통합특별시 순천시 왕지4길 10-15",
+      "lat": 34.968660322532,
+      "lng": 127.524699015505,
+      "phone": "061-724-8781",
+      "url": "http://place.map.kakao.com/638389745",
+      "category": "음식점 > 한식 > 국수 > 칼국수",
       "indoor": true,
       "source": "kakao",
       "score": 50
@@ -22159,7 +22159,7 @@
       "address": "경남 창원시 마산회원구 양덕남8길 55",
       "lat": 35.224054682988836,
       "lng": 128.5867281693023,
-      "phone": "010-8129-5078",
+      "phone": "0507-1447-5078",
       "url": "http://place.map.kakao.com/786102916",
       "category": "음식점 > 한식 > 해물,생선 > 장어",
       "indoor": true,
@@ -24188,7 +24188,7 @@
       "lat": 33.5132842,
       "lng": 126.8582339,
       "phone": "",
-      "url": "",
+      "url": "https://smartstore.naver.com/memeus",
       "category": "음식점>한식",
       "indoor": true,
       "source": "naver",
@@ -24394,6 +24394,18 @@
       "phone": "",
       "url": "http://www.instagram.com/shunsikdang",
       "category": "음식점>일식>일식당",
+      "indoor": true,
+      "source": "naver",
+      "score": 60
+    },
+    {
+      "name": "밀도",
+      "address": "제주특별자치도 서귀포시 이어도로 910",
+      "lat": 33.2370423,
+      "lng": 126.5118777,
+      "phone": "",
+      "url": "",
+      "category": "카페,디저트>카페",
       "indoor": true,
       "source": "naver",
       "score": 60
@@ -25340,19 +25352,6 @@
       "score": 80
     },
     {
-      "name": "잠실유수지공원",
-      "address": "서울특별시 송파구 도곡로62길 10 (잠실동)",
-      "lat": 37.50385171560499,
-      "lng": 127.07734463444106,
-      "phone": "",
-      "url": "https://map.kakao.com/link/search/%EC%9E%A0%EC%8B%A4%EC%9C%A0%EC%88%98%EC%A7%80%EA%B3%B5%EC%9B%90",
-      "category": "관광지",
-      "indoor": false,
-      "source": "tourapi",
-      "verified": "한국관광공사 반려동물 동반 공식 인증",
-      "score": 80
-    },
-    {
       "name": "덕수공원 반려견놀이터",
       "address": "경기 고양시 덕양구 동산동 332",
       "lat": 37.6414513652171,
@@ -25891,110 +25890,6 @@
       "score": 50
     },
     {
-      "name": "용산가족공원",
-      "address": "서울특별시 용산구 서빙고로 137 (용산동6가)",
-      "lat": 37.5247022358,
-      "lng": 126.9777402465,
-      "phone": "",
-      "url": "https://map.kakao.com/link/search/%EC%9A%A9%EC%82%B0%EA%B0%80%EC%A1%B1%EA%B3%B5%EC%9B%90",
-      "category": "관광지",
-      "indoor": false,
-      "source": "tourapi",
-      "verified": "한국관광공사 반려동물 동반 공식 인증",
-      "score": 80
-    },
-    {
-      "name": "이촌한강공원",
-      "address": "서울특별시 용산구 이촌로72길 62 (이촌동)",
-      "lat": 37.5178205563,
-      "lng": 126.9708511614,
-      "phone": "",
-      "url": "https://map.kakao.com/link/search/%EC%9D%B4%EC%B4%8C%ED%95%9C%EA%B0%95%EA%B3%B5%EC%9B%90",
-      "category": "관광지",
-      "indoor": false,
-      "source": "tourapi",
-      "verified": "한국관광공사 반려동물 동반 공식 인증",
-      "score": 80
-    },
-    {
-      "name": "서울 효창공원",
-      "address": "서울특별시 용산구 효창원로 177-18 (효창동)",
-      "lat": 37.5445089972,
-      "lng": 126.9618771947,
-      "phone": "",
-      "url": "https://map.kakao.com/link/search/%EC%84%9C%EC%9A%B8%20%ED%9A%A8%EC%B0%BD%EA%B3%B5%EC%9B%90",
-      "category": "관광지",
-      "indoor": false,
-      "source": "tourapi",
-      "verified": "한국관광공사 반려동물 동반 공식 인증",
-      "score": 80
-    },
-    {
-      "name": "용양봉저정공원",
-      "address": "서울특별시 동작구 본동 산 3-9",
-      "lat": 37.5118,
-      "lng": 126.9585,
-      "phone": "",
-      "url": "https://map.kakao.com/link/search/%EC%9A%A9%EC%96%91%EB%B4%89%EC%A0%80%EC%A0%95%EA%B3%B5%EC%9B%90",
-      "category": "관광지",
-      "indoor": false,
-      "source": "tourapi",
-      "verified": "한국관광공사 반려동물 동반 공식 인증",
-      "score": 80
-    },
-    {
-      "name": "사육신공원",
-      "address": "서울특별시 동작구 노량진로 191 (노량진동)",
-      "lat": 37.5134566025,
-      "lng": 126.9493614921,
-      "phone": "",
-      "url": "https://map.kakao.com/link/search/%EC%82%AC%EC%9C%A1%EC%8B%A0%EA%B3%B5%EC%9B%90",
-      "category": "관광지",
-      "indoor": false,
-      "source": "tourapi",
-      "verified": "한국관광공사 반려동물 동반 공식 인증",
-      "score": 80
-    },
-    {
-      "name": "여의도한강공원",
-      "address": "서울특별시 영등포구 여의동로 330 (여의도동)",
-      "lat": 37.5263478533,
-      "lng": 126.9335951931,
-      "phone": "",
-      "url": "https://map.kakao.com/link/search/%EC%97%AC%EC%9D%98%EB%8F%84%ED%95%9C%EA%B0%95%EA%B3%B5%EC%9B%90",
-      "category": "관광지",
-      "indoor": false,
-      "source": "tourapi",
-      "verified": "한국관광공사 반려동물 동반 공식 인증",
-      "score": 80
-    },
-    {
-      "name": "여의도한강공원 멀티프라자",
-      "address": "서울특별시 영등포구 여의도동 84-4",
-      "lat": 37.5291,
-      "lng": 126.9324,
-      "phone": "",
-      "url": "https://map.kakao.com/link/search/%EC%97%AC%EC%9D%98%EB%8F%84%ED%95%9C%EA%B0%95%EA%B3%B5%EC%9B%90%20%EB%A9%80%ED%8B%B0%ED%94%84%EB%9D%BC%EC%9E%90",
-      "category": "관광지",
-      "indoor": false,
-      "source": "tourapi",
-      "verified": "한국관광공사 반려동물 동반 공식 인증",
-      "score": 80
-    },
-    {
-      "name": "손기정체육공원",
-      "address": "서울특별시 중구 손기정로 101-4 (만리동2가) 손기정공원",
-      "lat": 37.555923,
-      "lng": 126.965159,
-      "phone": "",
-      "url": "https://map.kakao.com/link/search/%EC%86%90%EA%B8%B0%EC%A0%95%EC%B2%B4%EC%9C%A1%EA%B3%B5%EC%9B%90",
-      "category": "관광지",
-      "indoor": false,
-      "source": "tourapi",
-      "verified": "한국관광공사 반려동물 동반 공식 인증",
-      "score": 80
-    },
-    {
       "name": "양주시 독바위공원 전기차충전소",
       "address": "경기 양주시 회천로 203",
       "lat": 37.8241979078864,
@@ -26044,7 +25939,7 @@
     },
     {
       "name": "도봉구 반려견놀이터",
-      "address": "서울 도봉구 해등로3길 48-11",
+      "address": "서울 도봉구 창동 677",
       "lat": 37.6475496257507,
       "lng": 127.040606832678,
       "phone": "",
@@ -27502,6 +27397,18 @@
       "phone": "010-8488-5115",
       "url": "http://place.map.kakao.com/1155994885",
       "category": "가정,생활 > 반려동물 > 반려견놀이터",
+      "indoor": false,
+      "source": "kakao",
+      "score": 50
+    },
+    {
+      "name": "으르렁애견카페",
+      "address": "경기 파주시 청암로17번길 27",
+      "lat": 37.72883450714017,
+      "lng": 126.73556000098478,
+      "phone": "031-947-1981",
+      "url": "http://place.map.kakao.com/27542772",
+      "category": "음식점 > 카페 > 테마카페 > 애견카페",
       "indoor": false,
       "source": "kakao",
       "score": 50
@@ -29619,24 +29526,24 @@
       "score": 50
     },
     {
-      "name": "멍또와",
-      "address": "부산 기장군 기장읍 내리길 146-7",
-      "lat": 35.21740088663562,
-      "lng": 129.19947876598587,
-      "phone": "0502-5550-2360",
-      "url": "http://place.map.kakao.com/487350784",
+      "name": "멍 쓰쿨 부산본점",
+      "address": "부산 연제구 쌍미천로 160",
+      "lat": 35.1869095192877,
+      "lng": 129.087505919419,
+      "phone": "",
+      "url": "http://place.map.kakao.com/1992708146",
       "category": "가정,생활 > 반려동물 > 반려견놀이터",
       "indoor": false,
       "source": "kakao",
       "score": 50
     },
     {
-      "name": "댕댕가르텐 연산점",
-      "address": "부산 연제구 거제천로136번길 35",
-      "lat": 35.1848943102002,
-      "lng": 129.077670901962,
-      "phone": "",
-      "url": "http://place.map.kakao.com/1160479469",
+      "name": "멍또와",
+      "address": "부산 기장군 기장읍 내리길 146-7",
+      "lat": 35.21740088663562,
+      "lng": 129.19947876598587,
+      "phone": "0502-5550-2360",
+      "url": "http://place.map.kakao.com/487350784",
       "category": "가정,생활 > 반려동물 > 반려견놀이터",
       "indoor": false,
       "source": "kakao",
@@ -29715,6 +29622,18 @@
       "score": 50
     },
     {
+      "name": "댕댕가르텐 연산점",
+      "address": "부산 연제구 거제천로136번길 35",
+      "lat": 35.1848943102002,
+      "lng": 129.077670901962,
+      "phone": "",
+      "url": "http://place.map.kakao.com/1160479469",
+      "category": "가정,생활 > 반려동물 > 반려견놀이터",
+      "indoor": false,
+      "source": "kakao",
+      "score": 50
+    },
+    {
       "name": "멍크라운 프리미엄펫케어",
       "address": "부산 동구 중앙대로231번길 16",
       "lat": 35.1182431019474,
@@ -29757,18 +29676,6 @@
       "lng": 129.035994047549,
       "phone": "",
       "url": "http://place.map.kakao.com/1183777713",
-      "category": "가정,생활 > 반려동물 > 반려견놀이터",
-      "indoor": false,
-      "source": "kakao",
-      "score": 50
-    },
-    {
-      "name": "멍크인",
-      "address": "부산 서구 대영로30번길 3",
-      "lat": 35.1092050001908,
-      "lng": 129.014910435435,
-      "phone": "010-5533-9019",
-      "url": "http://place.map.kakao.com/280979766",
       "category": "가정,생활 > 반려동물 > 반려견놀이터",
       "indoor": false,
       "source": "kakao",
